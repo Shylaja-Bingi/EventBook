@@ -1,0 +1,21 @@
+<h2>My Event Bookings</h2>
+
+<table border="1">
+<tr>
+    <th>Booking ID</th>
+    <th>User Name</th>
+    <th>User Email</th>
+    <th>Event Title</th>
+    <th>Ticket ID</th>
+</tr>
+
+{% for row in rows %}
+<tr>
+    <td>{{row[0]}}</td>
+    <td>{{row[1]}}</td>
+    <td>{{row[2]}}</td>
+    <td>{{row[3]}}</td>
+    <td>{{row[4]}}</td>
+</tr>
+{% endfor %}
+</table>

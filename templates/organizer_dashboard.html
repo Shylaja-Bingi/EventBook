@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Organizer Dashboard</h3>
+
+<table class="table table-bordered">
+  <tr>
+    <th>Event Title</th>
+    <th>Booked</th>
+    <th>Available</th>
+  </tr>
+
+  {% for row in stats %}
+  <tr>
+    <td>{{ row[1] }}</td>
+    <td>{{ row[2] }}</td>
+    <td>{{ row[3] }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+{% endblock %}

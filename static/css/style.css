@@ -1,0 +1,50 @@
+:root {
+    --main-green:#25a244;
+}
+
+/* global */
+body{
+    background:#f5f7f6;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    border-radius:20px;
+    margin:15px;
+}
+
+/* headings */
+h1,h2,h3,h4{
+    color:var(--main-green);
+    font-weight:600;
+}
+
+/* CARD STYLE for events & bookings */
+.eb-card{
+    background:white;
+    padding:18px;
+    border-radius:18px;
+    box-shadow:0 0 10px rgba(0,0,0,0.06);
+    transition:0.2s;
+}
+.eb-card:hover{
+    transform: translateY(-3px);
+    box-shadow:0 0 18px rgba(0,0,0,0.09);
+}
+
+/* BUTTON STYLE */
+.btn-eb{
+    background:var(--main-green);
+    color:white;
+    border-radius:12px;
+    padding:10px 18px;
+    border:none;
+}
+.btn-eb:hover{
+    background:#208637;
+    color:white;
+}
+.event-card {
+  border-radius: 12px;
+}

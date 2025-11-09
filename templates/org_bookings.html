@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Event Bookings</h2>
+<table class="table table-bordered">
+    <tr><th>ID</th><th>Event Title</th><th>User Name</th><th>Ticket ID</th></tr>
+    {% for r in rows %}
+     <tr>
+        <td>{{r[0]}}</td>
+        <td>{{r[1]}}</td>
+        <td>{{r[2]}}</td>
+        <td>{{r[3]}}</td>
+     </tr>
+    {% endfor %}
+</table>
+{% endblock %}

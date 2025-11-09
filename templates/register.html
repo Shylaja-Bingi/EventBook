@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="d-flex justify-content-center align-items-center" style="height:70vh">
+  <div class="card shadow-lg p-3" style="width:400px; border-radius:20px; margin-top: 90px">
+    <h3 class="text-center mb-4 fw-bold text-success">Register</h3>
+
+    <form method="POST">
+      <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-control" name="fullname" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" name="email" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" name="password" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Confirm Password</label>
+        <input type="password" class="form-control" name="confirm_password" required>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label">Role</label>
+        <select name="role" class="form-select" required>
+          <option value="user">User</option>
+          <option value="organizer">Organizer</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100 rounded-3">Register</button>
+      <p class="mt-3 text-center">
+        Already have an account? <a href="/login">Login</a>
+    </p>
+
+    </form>
+  </div>
+</div>
+
+{% endblock %}

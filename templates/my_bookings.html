@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3 class="mb-4">My Bookings</h3>
+
+<div class="row">
+  {% for b in bookings %}
+  <div class="col-md-4 mb-4">
+    <div class="card event-card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">{{ b[2] }}</h5>
+        <p class="card-text mb-1"><strong>Ticket:</strong> {{ b[1] }}</p>
+        <p class="card-text"><strong>Date:</strong> {{ b[3] }}</p>
+
+        <a href="/ticket_pdf/{{ b[1] }}" class="btn btn-success btn-sm w-100">Download Ticket</a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% endblock %}
+

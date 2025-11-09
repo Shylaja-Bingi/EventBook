@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3 class="mb-4">Your Events</h3>
+
+<div class="row g-4">
+  {% for e in events %}
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">{{ e[1] }}</h5>
+          <p><b>Date:</b> {{ e[3] }}</p>
+          <p><b>Location:</b> {{ e[4] }}</p>
+          <span class="badge bg-secondary">{{ e[7] }}</span>
+          <a href="/organizer/delete_event/{{ e[0] }}" class="btn btn-danger btn-sm">Delete</a>
+
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+{% endblock %}

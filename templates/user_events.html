@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3 class="mb-4 fw-semibold">All Events</h3>
+
+<div class="row g-4">
+  {% for e in events %}
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm border-0 rounded-4">
+      <div class="card-body">
+        <h5 class="card-title fw-bold text-success">{{ e[1] }}</h5>
+        <p class="mb-1"><strong>Date:</strong> {{ e[3] }}</p>
+        <p class="mb-1"><strong>Location:</strong> {{ e[4] }}</p>
+        <p class="mb-3"><strong>Seats:</strong> {{ e[5] }}</p>
+
+        {% if e[7] == 'closed' %}
+        <button class="btn btn-secondary w-100 rounded-3" disabled>
+          Bookings Closed
+        </button>
+        {% else %}
+        <form action="/book/{{ event[0] }}" method="post">
+            <button type="submit">Book Now</button>
+        </form>
+
+        {% endif %}
+
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% endblock %}

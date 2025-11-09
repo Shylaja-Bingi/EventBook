@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mt-4">Booking Success!</h2>
+<p>Your Ticket ID : <b>{{ticket_id}}</b></p>
+
+<a class="btn btn-primary" href="/ticket_pdf/{{event_id}}/{{ticket_id}}">
+  Download Ticket PDF
+</a>
+{% endblock %}

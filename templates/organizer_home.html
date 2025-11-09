@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3 class="mb-4 fw-semibold">Welcome Organizer</h3>
+
+<div class="row mb-4 text-center">
+  <div class="col-md-4">
+    <div class="p-3 bg-primary text-white rounded-4 shadow-sm">
+      <h4 class="mb-0">{{ total_events }}</h4>
+      <small>Total Events</small>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="p-3 bg-success text-white rounded-4 shadow-sm">
+      <h4 class="mb-0">{{ total_bookings }}</h4>
+      <small>Total Bookings</small>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="p-3 bg-warning text-dark rounded-4 shadow-sm">
+      <h4 class="mb-0">{{ total_tickets }}</h4>
+      <small>Total Tickets Sold</small>
+    </div>
+  </div>
+</div>
+
+
+<div class="row g-4">
+
+  <div class="col-md-6">
+    <div class="card shadow-sm border-0" style="border-radius:14px">
+      <div class="card-body text-center">
+        <h5 class="fw-bold">Create New Event</h5>
+        <p class="text-muted">Add a new event and publish</p>
+        <a href="/organizer/create_event" class="btn btn-success w-50">Create</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card shadow-sm border-0" style="border-radius:14px">
+      <div class="card-body text-center">
+        <h5 class="fw-bold">My Events</h5>
+        <p class="text-muted">View all events you created</p>
+        <a href="/organizer/events" class="btn btn-primary w-50">View</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
+

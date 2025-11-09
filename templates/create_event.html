@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="d-flex justify-content-center mt-4">
+  <div class="card shadow p-4" style="width:480px; border-radius:18px;">
+
+    <h3 class="mb-3 text-center">Create New Event</h3>
+
+    <form action="/organizer/create_event" method="POST">
+
+      <div class="mb-3">
+        <label class="form-label">Event Title</label>
+        <input type="text" class="form-control" name="title" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea class="form-control" name="description" rows="2" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Date</label>
+        <input type="date" class="form-control" name="date" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Location</label>
+        <input type="text" class="form-control" name="location" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Total Seats</label>
+        <input type="number" class="form-control" name="seats" required>
+      </div>
+
+
+      <button type="submit" class="btn btn-success w-100">Create Event</button>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
